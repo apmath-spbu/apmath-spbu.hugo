@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="538" height="246" viewBox="-26 -26 538 246" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="538" height="246" rx="16" fill="#0E1524"/>
+<g font-family="Menlo" text-anchor="middle">
+<text x="298.0" y="24.0" fill="#8FA0C0" font-size="13.5" text-anchor="middle" font-family="PT Sans">union { float f; int i; } — одна коробка на 4 байта</text>
+<text x="132.0" y="52.0" fill="#8FA0C0" font-size="13.5" text-anchor="end" font-family="PT Sans">записали:</text>
+<text x="298.0" y="52.0" fill="#3DDC84" font-size="15" text-anchor="middle" font-family="Menlo">u.f = 1.0f</text>
+<rect x="150.0" y="70.0" width="68.0" height="44.0" rx="5" fill="#10263A" stroke="#4FC3F7"/>
+<text x="184.0" y="98.0" fill="#E8EDF7" font-size="17" text-anchor="middle" font-family="Menlo">00</text>
+<rect x="224.0" y="70.0" width="68.0" height="44.0" rx="5" fill="#10263A" stroke="#4FC3F7"/>
+<text x="258.0" y="98.0" fill="#E8EDF7" font-size="17" text-anchor="middle" font-family="Menlo">00</text>
+<rect x="298.0" y="70.0" width="68.0" height="44.0" rx="5" fill="#10263A" stroke="#4FC3F7"/>
+<text x="332.0" y="98.0" fill="#E8EDF7" font-size="17" text-anchor="middle" font-family="Menlo">80</text>
+<rect x="372.0" y="70.0" width="68.0" height="44.0" rx="5" fill="#10263A" stroke="#4FC3F7"/>
+<text x="406.0" y="98.0" fill="#E8EDF7" font-size="17" text-anchor="middle" font-family="Menlo">3F</text>
+<text x="132.0" y="98.0" fill="#8FA0C0" font-size="13.5" text-anchor="end" font-family="PT Sans">байты:</text>
+<text x="132.0" y="152.0" fill="#8FA0C0" font-size="13.5" text-anchor="end" font-family="PT Sans">прочитали:</text>
+<text x="298.0" y="152.0" fill="#FF6B6B" font-size="17" text-anchor="middle" font-family="Menlo">u.i  →  1 065 353 216</text>
+<text x="298.0" y="180.0" fill="#8FA0C0" font-size="13" text-anchor="middle" font-family="PT Sans">те же биты, другой взгляд — и никто не предупредил</text>
+</g>
+</svg>

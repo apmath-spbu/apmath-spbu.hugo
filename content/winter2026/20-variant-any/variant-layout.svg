@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="808" height="288" viewBox="-26 -26 808 288" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="808" height="288" rx="16" fill="#0E1524"/>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#10263A"/><line x1="0" y1="0" x2="0" y2="6" stroke="#2B3B5C" stroke-width="3"/></pattern></defs>
+<g font-family="Menlo" text-anchor="middle">
+<text x="422.0" y="20.0" fill="#8FA0C0" font-size="13" text-anchor="middle" font-family="PT Sans">место под самого крупного жильца · 24 Б</text>
+<text x="622.0" y="20.0" fill="#C792EA" font-size="13" text-anchor="middle" font-family="PT Sans">тег</text>
+<text x="686.0" y="20.0" fill="#5C6B8A" font-size="12" text-anchor="middle" font-family="PT Sans">выравнивание</text>
+<text x="214.0" y="52.0" fill="#E8EDF7" font-size="14" text-anchor="end" font-family="Menlo">Cell c;</text>
+<rect x="230.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="246.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="262.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="278.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="294.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="310.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="326.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="342.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="358.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="374.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="390.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="406.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="422.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="438.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="454.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="470.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="486.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="502.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="518.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="534.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="550.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="566.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="582.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="598.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="614.0" y="32.0" width="14.0" height="30.0" rx="2" fill="#C792EA" stroke="#C792EA" fill-opacity="0.9"/>
+<text x="621.0" y="52.0" fill="#0E1524" font-size="14" text-anchor="middle" font-family="Menlo">0</text>
+<rect x="630.0" y="32.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="646.0" y="32.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="662.0" y="32.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="678.0" y="32.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="694.0" y="32.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="710.0" y="32.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="726.0" y="32.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<text x="422.0" y="79.0" fill="#8FA0C0" font-size="13" text-anchor="middle" font-family="PT Sans">monostate — «пусто»</text>
+<text x="214.0" y="114.0" fill="#E8EDF7" font-size="14" text-anchor="end" font-family="Menlo">c = 3.14;</text>
+<rect x="230.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.85"/>
+<rect x="246.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.85"/>
+<rect x="262.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.85"/>
+<rect x="278.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.85"/>
+<rect x="294.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.85"/>
+<rect x="310.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.85"/>
+<rect x="326.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.85"/>
+<rect x="342.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.85"/>
+<rect x="358.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="374.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="390.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="406.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="422.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="438.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="454.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="470.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="486.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="502.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="518.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="534.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="550.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="566.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="582.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="598.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="614.0" y="94.0" width="14.0" height="30.0" rx="2" fill="#C792EA" stroke="#C792EA" fill-opacity="0.9"/>
+<text x="621.0" y="114.0" fill="#0E1524" font-size="14" text-anchor="middle" font-family="Menlo">1</text>
+<rect x="630.0" y="94.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="646.0" y="94.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="662.0" y="94.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="678.0" y="94.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="694.0" y="94.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="710.0" y="94.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="726.0" y="94.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<text x="422.0" y="141.0" fill="#4FC3F7" font-size="13" text-anchor="middle" font-family="PT Sans">double · 8 Б</text>
+<text x="214.0" y="176.0" fill="#E8EDF7" font-size="14" text-anchor="end" font-family="Menlo">c = "привет"s;</text>
+<rect x="230.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="246.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="262.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="278.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="294.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="310.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="326.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="342.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="358.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="374.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="390.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="406.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="422.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="438.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="454.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="470.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="486.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="502.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="518.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="534.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="550.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="566.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="582.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="598.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="614.0" y="156.0" width="14.0" height="30.0" rx="2" fill="#C792EA" stroke="#C792EA" fill-opacity="0.9"/>
+<text x="621.0" y="176.0" fill="#0E1524" font-size="14" text-anchor="middle" font-family="Menlo">2</text>
+<rect x="630.0" y="156.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="646.0" y="156.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="662.0" y="156.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="678.0" y="156.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="694.0" y="156.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="710.0" y="156.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="726.0" y="156.0" width="14.0" height="30.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<text x="422.0" y="203.0" fill="#F78C6C" font-size="13" text-anchor="middle" font-family="PT Sans">std::string · 24 Б</text>
+<text x="486.0" y="222.0" fill="#8FA0C0" font-size="13" text-anchor="middle" font-family="PT Sans">sizeof(Cell) = 32 · кучи нет · старого жильца выселяет сам variant (деструктор)</text>
+</g>
+</svg>

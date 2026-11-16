@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="652" height="224" viewBox="-26 -26 652 224" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="652" height="224" rx="16" fill="#0E1524"/>
+<g font-family="Menlo" text-anchor="middle">
+<text x="20.0" y="20.0" fill="#E8EDF7" font-size="14" text-anchor="start" font-family="Menlo">unique_ptr + virtual</text>
+<rect x="20.0" y="26.0" width="470.0" height="30.0" rx="4" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.8"/>
+<text x="498.0" y="47.0" fill="#F78C6C" font-size="15" text-anchor="start" font-family="Menlo">45.0 мс</text>
+<text x="20.0" y="84.0" fill="#E8EDF7" font-size="14" text-anchor="start" font-family="Menlo">variant + visit</text>
+<rect x="20.0" y="90.0" width="405.2" height="30.0" rx="4" fill="#3DDC84" stroke="#3DDC84" fill-opacity="0.8"/>
+<text x="433.2" y="111.0" fill="#3DDC84" font-size="15" text-anchor="start" font-family="Menlo">38.8 мс</text>
+<text x="20.0" y="160.0" fill="#8FA0C0" font-size="12.5" text-anchor="start" font-family="PT Sans">10⁷ фигур, сумма площадей · clang++ -O2 · Apple M</text>
+</g>
+</svg>

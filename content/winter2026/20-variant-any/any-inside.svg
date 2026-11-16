@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="883" height="336" viewBox="-26 -26 883 336" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="883" height="336" rx="16" fill="#0E1524"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B6B"/></marker></defs>
+<g font-family="Menlo" text-anchor="middle">
+<text x="380.0" y="20.0" fill="#8FA0C0" font-size="13" text-anchor="middle" font-family="PT Sans">встроенный буфер · 24 Б</text>
+<text x="620.0" y="20.0" fill="#FEBC2E" font-size="13" text-anchor="middle" font-family="PT Sans">«паспорт» типа</text>
+<text x="184.0" y="52.0" fill="#E8EDF7" font-size="14" text-anchor="end" font-family="Menlo">std::any a = 42;</text>
+<rect x="200.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.85"/>
+<rect x="215.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.85"/>
+<rect x="230.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.85"/>
+<rect x="245.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.85"/>
+<rect x="260.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="275.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="290.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="305.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="320.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="335.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="350.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="365.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="380.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="395.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="410.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="425.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="440.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="455.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="470.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="485.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="500.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="515.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="530.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="545.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="560.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="575.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="590.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="605.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="620.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="635.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="650.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="665.0" y="32.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<text x="380.0" y="79.0" fill="#4FC3F7" font-size="13" text-anchor="middle" font-family="PT Sans">int — прямо в буфере</text>
+<text x="184.0" y="114.0" fill="#E8EDF7" font-size="14" text-anchor="end" font-family="Menlo">a = "привет"s;</text>
+<rect x="200.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="215.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="230.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="245.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="260.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="275.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="290.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="305.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="320.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="335.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="350.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="365.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="380.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="395.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="410.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="425.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="440.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="455.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="470.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="485.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="500.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="515.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="530.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="545.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.85"/>
+<rect x="560.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="575.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="590.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="605.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="620.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="635.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="650.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="665.0" y="94.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<text x="380.0" y="141.0" fill="#F78C6C" font-size="13" text-anchor="middle" font-family="PT Sans">std::string — тоже влезла</text>
+<text x="184.0" y="176.0" fill="#E8EDF7" font-size="14" text-anchor="end" font-family="Menlo">a = Big{};</text>
+<rect x="200.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#FF6B6B" stroke="#FF6B6B" fill-opacity="0.85"/>
+<rect x="215.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#FF6B6B" stroke="#FF6B6B" fill-opacity="0.85"/>
+<rect x="230.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#FF6B6B" stroke="#FF6B6B" fill-opacity="0.85"/>
+<rect x="245.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#FF6B6B" stroke="#FF6B6B" fill-opacity="0.85"/>
+<rect x="260.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#FF6B6B" stroke="#FF6B6B" fill-opacity="0.85"/>
+<rect x="275.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#FF6B6B" stroke="#FF6B6B" fill-opacity="0.85"/>
+<rect x="290.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#FF6B6B" stroke="#FF6B6B" fill-opacity="0.85"/>
+<rect x="305.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#FF6B6B" stroke="#FF6B6B" fill-opacity="0.85"/>
+<rect x="320.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="335.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="350.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="365.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="380.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="395.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="410.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="425.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="440.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="455.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="470.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="485.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="500.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="515.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="530.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="545.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#10263A" stroke="#31405F"/>
+<rect x="560.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="575.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="590.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="605.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="620.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="635.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="650.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<rect x="665.0" y="156.0" width="13.0" height="30.0" rx="2" fill="#3A3010" stroke="#FEBC2E"/>
+<text x="380.0" y="238.0" fill="#FF6B6B" font-size="13" text-anchor="middle" font-family="PT Sans">Big — 64 Б: в буфере только указатель</text>
+<rect x="715.0" y="140.0" width="100.0" height="62.0" rx="5" fill="#FF6B6B" stroke="#FF6B6B" fill-opacity="0.25"/>
+<text x="765.0" y="168.0" fill="#FF6B6B" font-size="14" text-anchor="middle" font-family="Menlo">Big</text>
+<text x="765.0" y="188.0" fill="#FF6B6B" font-size="12" text-anchor="middle" font-family="PT Sans">64 Б в куче</text>
+<path d="M260,188 C260,236 695,236 729,204" fill="none" stroke="#FF6B6B" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="440.0" y="272.0" fill="#8FA0C0" font-size="13" text-anchor="middle" font-family="PT Sans">sizeof(std::any) = 32 · тип проверяется при каждом any_cast — в рантайме</text>
+</g>
+</svg>

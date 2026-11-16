@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="872" height="298" viewBox="-26 -26 872 298" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="872" height="298" rx="16" fill="#0E1524"/>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#10263A"/><line x1="0" y1="0" x2="0" y2="6" stroke="#2B3B5C" stroke-width="3"/></pattern></defs>
+<g font-family="Menlo" text-anchor="middle">
+<text x="276.0" y="36.0" fill="#E8EDF7" font-size="13" text-anchor="end" font-family="Menlo">union { float; uint32_t; }</text>
+<rect x="290.0" y="18.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="305.0" y="18.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="320.0" y="18.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="335.0" y="18.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<text x="360.0" y="36.0" fill="#FEBC2E" font-size="15" text-anchor="start" font-family="Menlo">4</text>
+<text x="276.0" y="86.0" fill="#E8EDF7" font-size="13" text-anchor="end" font-family="Menlo">variant&lt;float, uint32_t&gt;</text>
+<rect x="290.0" y="68.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="305.0" y="68.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="320.0" y="68.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="335.0" y="68.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="350.0" y="68.0" width="13.0" height="26.0" rx="2" fill="#C792EA" stroke="#C792EA" fill-opacity="0.9"/>
+<rect x="365.0" y="68.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="380.0" y="68.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="395.0" y="68.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<text x="420.0" y="86.0" fill="#FEBC2E" font-size="15" text-anchor="start" font-family="Menlo">8</text>
+<text x="276.0" y="136.0" fill="#E8EDF7" font-size="13" text-anchor="end" font-family="Menlo">variant&lt;char, double&gt;</text>
+<rect x="290.0" y="118.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="305.0" y="118.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="320.0" y="118.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="335.0" y="118.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="350.0" y="118.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="365.0" y="118.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="380.0" y="118.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="395.0" y="118.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="410.0" y="118.0" width="13.0" height="26.0" rx="2" fill="#C792EA" stroke="#C792EA" fill-opacity="0.9"/>
+<rect x="425.0" y="118.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="440.0" y="118.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="455.0" y="118.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="470.0" y="118.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="485.0" y="118.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="500.0" y="118.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="515.0" y="118.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<text x="540.0" y="136.0" fill="#FEBC2E" font-size="15" text-anchor="start" font-family="Menlo">16</text>
+<text x="276.0" y="186.0" fill="#E8EDF7" font-size="13" text-anchor="end" font-family="Menlo">variant&lt;monostate, int, string&gt;</text>
+<rect x="290.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="305.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="320.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="335.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="350.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="365.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="380.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="395.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="410.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="425.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="440.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="455.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="470.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="485.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="500.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="515.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="530.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="545.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="560.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="575.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="590.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="605.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="620.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="635.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7" fill-opacity="0.8"/>
+<rect x="650.0" y="168.0" width="13.0" height="26.0" rx="2" fill="#C792EA" stroke="#C792EA" fill-opacity="0.9"/>
+<rect x="665.0" y="168.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="680.0" y="168.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="695.0" y="168.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="710.0" y="168.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="725.0" y="168.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="740.0" y="168.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<rect x="755.0" y="168.0" width="13.0" height="26.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<text x="780.0" y="186.0" fill="#FEBC2E" font-size="15" text-anchor="start" font-family="Menlo">32</text>
+<rect x="290.0" y="222.0" width="13.0" height="13.0" rx="2" fill="#4FC3F7" stroke="#4FC3F7"/>
+<text x="309.0" y="233.0" fill="#8FA0C0" font-size="13" text-anchor="start" font-family="PT Sans">данные</text>
+<rect x="359.2" y="222.0" width="13.0" height="13.0" rx="2" fill="#C792EA" stroke="#C792EA"/>
+<text x="378.2" y="233.0" fill="#8FA0C0" font-size="13" text-anchor="start" font-family="PT Sans">тег</text>
+<rect x="406.8" y="222.0" width="13.0" height="13.0" rx="2" fill="url(#hatch)" stroke="#31405F"/>
+<text x="425.8" y="233.0" fill="#8FA0C0" font-size="13" text-anchor="start" font-family="PT Sans">выравнивание (занятие 18)</text>
+</g>
+</svg>

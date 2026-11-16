@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="398" viewBox="-26 -26 812 398" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="812" height="398" rx="16" fill="#0E1524"/>
+<defs><marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4FC3F7"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3DDC84"/></marker></defs>
+<g font-family="Menlo" text-anchor="middle">
+<text x="170.0" y="22.0" fill="#4FC3F7" font-size="14" text-anchor="middle" font-family="Menlo">vector&lt;unique_ptr&lt;Shape&gt;&gt;</text>
+<rect x="30.0" y="36.0" width="42.0" height="30.0" rx="3" fill="#10263A" stroke="#4FC3F7"/>
+<circle cx="51" cy="51" r="4" fill="#4FC3F7"/>
+<rect x="78.0" y="36.0" width="42.0" height="30.0" rx="3" fill="#10263A" stroke="#4FC3F7"/>
+<circle cx="99" cy="51" r="4" fill="#4FC3F7"/>
+<rect x="126.0" y="36.0" width="42.0" height="30.0" rx="3" fill="#10263A" stroke="#4FC3F7"/>
+<circle cx="147" cy="51" r="4" fill="#4FC3F7"/>
+<rect x="174.0" y="36.0" width="42.0" height="30.0" rx="3" fill="#10263A" stroke="#4FC3F7"/>
+<circle cx="195" cy="51" r="4" fill="#4FC3F7"/>
+<rect x="222.0" y="36.0" width="42.0" height="30.0" rx="3" fill="#10263A" stroke="#4FC3F7"/>
+<circle cx="243" cy="51" r="4" fill="#4FC3F7"/>
+<rect x="270.0" y="36.0" width="42.0" height="30.0" rx="3" fill="#10263A" stroke="#4FC3F7"/>
+<circle cx="291" cy="51" r="4" fill="#4FC3F7"/>
+<rect x="20.0" y="96.0" width="310.0" height="196.0" rx="10" fill="none" stroke="#31405F" stroke-dasharray="5 4"/>
+<text x="316.0" y="284.0" fill="#5C6B8A" font-size="13" text-anchor="end" font-family="PT Sans">куча</text>
+<rect x="214.0" y="235.0" width="44.0" height="26.0" rx="4" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.75"/>
+<line x1="51.0" y1="56.0" x2="236.0" y2="233.0" stroke="#4FC3F7" stroke-width="1.2" marker-end="url(#ac)"/>
+<rect x="48.0" y="115.0" width="44.0" height="26.0" rx="4" fill="#C792EA" stroke="#C792EA" fill-opacity="0.75"/>
+<line x1="99.0" y1="56.0" x2="70.0" y2="113.0" stroke="#4FC3F7" stroke-width="1.2" marker-end="url(#ac)"/>
+<rect x="158.0" y="127.0" width="44.0" height="26.0" rx="4" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.75"/>
+<line x1="147.0" y1="56.0" x2="180.0" y2="125.0" stroke="#4FC3F7" stroke-width="1.2" marker-end="url(#ac)"/>
+<rect x="254.0" y="105.0" width="44.0" height="26.0" rx="4" fill="#C792EA" stroke="#C792EA" fill-opacity="0.75"/>
+<line x1="195.0" y1="56.0" x2="276.0" y2="103.0" stroke="#4FC3F7" stroke-width="1.2" marker-end="url(#ac)"/>
+<rect x="30.0" y="213.0" width="44.0" height="26.0" rx="4" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.75"/>
+<line x1="243.0" y1="56.0" x2="52.0" y2="211.0" stroke="#4FC3F7" stroke-width="1.2" marker-end="url(#ac)"/>
+<rect x="128.0" y="201.0" width="44.0" height="26.0" rx="4" fill="#C792EA" stroke="#C792EA" fill-opacity="0.75"/>
+<line x1="291.0" y1="56.0" x2="150.0" y2="199.0" stroke="#4FC3F7" stroke-width="1.2" marker-end="url(#ac)"/>
+<text x="175.0" y="316.0" fill="#8FA0C0" font-size="13" text-anchor="middle" font-family="PT Sans">указатель 8 Б + объект где-то в куче</text>
+<text x="175.0" y="336.0" fill="#FF6B6B" font-size="13" text-anchor="middle" font-family="PT Sans">процессор прыгает по адресам</text>
+<text x="570.0" y="22.0" fill="#4FC3F7" font-size="14" text-anchor="middle" font-family="Menlo">vector&lt;variant&lt;Circle, Square&gt;&gt;</text>
+<rect x="420.0" y="36.0" width="50.0" height="30.0" rx="3" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.75"/>
+<rect x="474.0" y="36.0" width="50.0" height="30.0" rx="3" fill="#C792EA" stroke="#C792EA" fill-opacity="0.75"/>
+<rect x="528.0" y="36.0" width="50.0" height="30.0" rx="3" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.75"/>
+<rect x="582.0" y="36.0" width="50.0" height="30.0" rx="3" fill="#C792EA" stroke="#C792EA" fill-opacity="0.75"/>
+<rect x="636.0" y="36.0" width="50.0" height="30.0" rx="3" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.75"/>
+<rect x="690.0" y="36.0" width="50.0" height="30.0" rx="3" fill="#C792EA" stroke="#C792EA" fill-opacity="0.75"/>
+<line x1="420.0" y1="86.0" x2="740.0" y2="86.0" stroke="#3DDC84" stroke-width="2.2" marker-end="url(#ao)"/>
+<text x="580.0" y="108.0" fill="#3DDC84" font-size="13" text-anchor="middle" font-family="PT Sans">один проход подряд по памяти</text>
+<text x="580.0" y="150.0" fill="#8FA0C0" font-size="13" text-anchor="middle" font-family="PT Sans">по 16 Б прямо в векторе</text>
+<text x="580.0" y="170.0" fill="#8FA0C0" font-size="13" text-anchor="middle" font-family="PT Sans">кучи нет · указателей нет</text>
+<rect x="460.0" y="196.0" width="18.0" height="14.0" rx="2" fill="#F78C6C" stroke="#F78C6C" fill-opacity="0.75"/>
+<text x="484.0" y="208.0" fill="#8FA0C0" font-size="13" text-anchor="start" font-family="PT Sans">Circle</text>
+<rect x="570.0" y="196.0" width="18.0" height="14.0" rx="2" fill="#C792EA" stroke="#C792EA" fill-opacity="0.75"/>
+<text x="594.0" y="208.0" fill="#8FA0C0" font-size="13" text-anchor="start" font-family="PT Sans">Square</text>
+</g>
+</svg>
