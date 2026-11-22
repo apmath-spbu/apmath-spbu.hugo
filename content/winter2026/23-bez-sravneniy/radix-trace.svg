@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1092" height="416" viewBox="-26 -26 1092 416" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="1092" height="416" rx="16" fill="#0E1524"/>
+
+<g font-family="Menlo" text-anchor="middle">
+<text x="115.0" y="24" fill="#8FA0C0" font-size="15" font-family="PT Sans" text-anchor="middle">вход</text>
+<rect x="60" y="50" width="110" height="28" rx="5" fill="#10263A" stroke="#4FC3F7" stroke-width="1.8"/>
+<text x="115.0" y="70" font-size="18"><tspan fill="#E8EDF7">5</tspan><tspan fill="#E8EDF7">2</tspan><tspan fill="#E8EDF7">3</tspan></text>
+<rect x="60" y="84" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="115.0" y="104" font-size="18"><tspan fill="#E8EDF7">1</tspan><tspan fill="#E8EDF7">8</tspan><tspan fill="#E8EDF7">1</tspan></text>
+<rect x="60" y="118" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="115.0" y="138" font-size="18"><tspan fill="#E8EDF7">7</tspan><tspan fill="#E8EDF7">4</tspan><tspan fill="#E8EDF7">2</tspan></text>
+<rect x="60" y="152" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="115.0" y="172" font-size="18"><tspan fill="#E8EDF7">3</tspan><tspan fill="#E8EDF7">2</tspan><tspan fill="#E8EDF7">5</tspan></text>
+<rect x="60" y="186" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="115.0" y="206" font-size="18"><tspan fill="#E8EDF7">4</tspan><tspan fill="#E8EDF7">1</tspan><tspan fill="#E8EDF7">8</tspan></text>
+<rect x="60" y="220" width="110" height="28" rx="5" fill="#10263A" stroke="#4FC3F7" stroke-width="1.8"/>
+<text x="115.0" y="240" font-size="18"><tspan fill="#E8EDF7">5</tspan><tspan fill="#E8EDF7">1</tspan><tspan fill="#E8EDF7">2</tspan></text>
+<rect x="60" y="254" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="115.0" y="274" font-size="18"><tspan fill="#E8EDF7">7</tspan><tspan fill="#E8EDF7">3</tspan><tspan fill="#E8EDF7">6</tspan></text>
+<rect x="60" y="288" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="115.0" y="308" font-size="18"><tspan fill="#E8EDF7">3</tspan><tspan fill="#E8EDF7">4</tspan><tspan fill="#E8EDF7">1</tspan></text>
+<text x="385.0" y="24" fill="#E8EDF7" font-size="15" font-family="PT Sans" text-anchor="middle">по единицам</text>
+<text x="385.0" y="40" fill="#8FA0C0" font-size="11" font-family="PT Sans" text-anchor="middle">проход 1: стабильный counting</text>
+<rect x="330" y="50" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="385.0" y="70" font-size="18"><tspan fill="#5A6A8A">1</tspan><tspan fill="#5A6A8A">8</tspan><tspan fill="#FEBC2E">1</tspan></text>
+<rect x="330" y="84" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="385.0" y="104" font-size="18"><tspan fill="#5A6A8A">3</tspan><tspan fill="#5A6A8A">4</tspan><tspan fill="#FEBC2E">1</tspan></text>
+<rect x="330" y="118" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="385.0" y="138" font-size="18"><tspan fill="#5A6A8A">7</tspan><tspan fill="#5A6A8A">4</tspan><tspan fill="#FEBC2E">2</tspan></text>
+<rect x="330" y="152" width="110" height="28" rx="5" fill="#10263A" stroke="#4FC3F7" stroke-width="1.8"/>
+<text x="385.0" y="172" font-size="18"><tspan fill="#5A6A8A">5</tspan><tspan fill="#5A6A8A">1</tspan><tspan fill="#FEBC2E">2</tspan></text>
+<rect x="330" y="186" width="110" height="28" rx="5" fill="#10263A" stroke="#4FC3F7" stroke-width="1.8"/>
+<text x="385.0" y="206" font-size="18"><tspan fill="#5A6A8A">5</tspan><tspan fill="#5A6A8A">2</tspan><tspan fill="#FEBC2E">3</tspan></text>
+<rect x="330" y="220" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="385.0" y="240" font-size="18"><tspan fill="#5A6A8A">3</tspan><tspan fill="#5A6A8A">2</tspan><tspan fill="#FEBC2E">5</tspan></text>
+<rect x="330" y="254" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="385.0" y="274" font-size="18"><tspan fill="#5A6A8A">7</tspan><tspan fill="#5A6A8A">3</tspan><tspan fill="#FEBC2E">6</tspan></text>
+<rect x="330" y="288" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="385.0" y="308" font-size="18"><tspan fill="#5A6A8A">4</tspan><tspan fill="#5A6A8A">1</tspan><tspan fill="#FEBC2E">8</tspan></text>
+<line x1="174" y1="98" x2="326" y2="64" stroke="#3E4C68" stroke-width="1"/>
+<line x1="174" y1="302" x2="326" y2="98" stroke="#3E4C68" stroke-width="1"/>
+<line x1="174" y1="132" x2="326" y2="132" stroke="#3E4C68" stroke-width="1"/>
+<line x1="174" y1="234" x2="326" y2="166" stroke="#4FC3F7" stroke-width="2"/>
+<line x1="174" y1="64" x2="326" y2="200" stroke="#4FC3F7" stroke-width="2"/>
+<line x1="174" y1="166" x2="326" y2="234" stroke="#3E4C68" stroke-width="1"/>
+<line x1="174" y1="268" x2="326" y2="268" stroke="#3E4C68" stroke-width="1"/>
+<line x1="174" y1="200" x2="326" y2="302" stroke="#3E4C68" stroke-width="1"/>
+<text x="655.0" y="24" fill="#E8EDF7" font-size="15" font-family="PT Sans" text-anchor="middle">по десяткам</text>
+<text x="655.0" y="40" fill="#8FA0C0" font-size="11" font-family="PT Sans" text-anchor="middle">проход 2: стабильный counting</text>
+<rect x="600" y="50" width="110" height="28" rx="5" fill="#10263A" stroke="#4FC3F7" stroke-width="1.8"/>
+<text x="655.0" y="70" font-size="18"><tspan fill="#5A6A8A">5</tspan><tspan fill="#FEBC2E">1</tspan><tspan fill="#E8EDF7">2</tspan></text>
+<rect x="600" y="84" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="655.0" y="104" font-size="18"><tspan fill="#5A6A8A">4</tspan><tspan fill="#FEBC2E">1</tspan><tspan fill="#E8EDF7">8</tspan></text>
+<rect x="600" y="118" width="110" height="28" rx="5" fill="#10263A" stroke="#4FC3F7" stroke-width="1.8"/>
+<text x="655.0" y="138" font-size="18"><tspan fill="#5A6A8A">5</tspan><tspan fill="#FEBC2E">2</tspan><tspan fill="#E8EDF7">3</tspan></text>
+<rect x="600" y="152" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="655.0" y="172" font-size="18"><tspan fill="#5A6A8A">3</tspan><tspan fill="#FEBC2E">2</tspan><tspan fill="#E8EDF7">5</tspan></text>
+<rect x="600" y="186" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="655.0" y="206" font-size="18"><tspan fill="#5A6A8A">7</tspan><tspan fill="#FEBC2E">3</tspan><tspan fill="#E8EDF7">6</tspan></text>
+<rect x="600" y="220" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="655.0" y="240" font-size="18"><tspan fill="#5A6A8A">3</tspan><tspan fill="#FEBC2E">4</tspan><tspan fill="#E8EDF7">1</tspan></text>
+<rect x="600" y="254" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="655.0" y="274" font-size="18"><tspan fill="#5A6A8A">7</tspan><tspan fill="#FEBC2E">4</tspan><tspan fill="#E8EDF7">2</tspan></text>
+<rect x="600" y="288" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="655.0" y="308" font-size="18"><tspan fill="#5A6A8A">1</tspan><tspan fill="#FEBC2E">8</tspan><tspan fill="#E8EDF7">1</tspan></text>
+<line x1="444" y1="166" x2="596" y2="64" stroke="#4FC3F7" stroke-width="2"/>
+<line x1="444" y1="302" x2="596" y2="98" stroke="#3E4C68" stroke-width="1"/>
+<line x1="444" y1="200" x2="596" y2="132" stroke="#4FC3F7" stroke-width="2"/>
+<line x1="444" y1="234" x2="596" y2="166" stroke="#3E4C68" stroke-width="1"/>
+<line x1="444" y1="268" x2="596" y2="200" stroke="#3E4C68" stroke-width="1"/>
+<line x1="444" y1="98" x2="596" y2="234" stroke="#3E4C68" stroke-width="1"/>
+<line x1="444" y1="132" x2="596" y2="268" stroke="#3E4C68" stroke-width="1"/>
+<line x1="444" y1="64" x2="596" y2="302" stroke="#3E4C68" stroke-width="1"/>
+<text x="925.0" y="24" fill="#E8EDF7" font-size="15" font-family="PT Sans" text-anchor="middle">по сотням</text>
+<text x="925.0" y="40" fill="#8FA0C0" font-size="11" font-family="PT Sans" text-anchor="middle">проход 3: стабильный counting</text>
+<rect x="870" y="50" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="925.0" y="70" font-size="18"><tspan fill="#FEBC2E">1</tspan><tspan fill="#E8EDF7">8</tspan><tspan fill="#E8EDF7">1</tspan></text>
+<rect x="870" y="84" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="925.0" y="104" font-size="18"><tspan fill="#FEBC2E">3</tspan><tspan fill="#E8EDF7">2</tspan><tspan fill="#E8EDF7">5</tspan></text>
+<rect x="870" y="118" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="925.0" y="138" font-size="18"><tspan fill="#FEBC2E">3</tspan><tspan fill="#E8EDF7">4</tspan><tspan fill="#E8EDF7">1</tspan></text>
+<rect x="870" y="152" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="925.0" y="172" font-size="18"><tspan fill="#FEBC2E">4</tspan><tspan fill="#E8EDF7">1</tspan><tspan fill="#E8EDF7">8</tspan></text>
+<rect x="870" y="186" width="110" height="28" rx="5" fill="#10263A" stroke="#4FC3F7" stroke-width="1.8"/>
+<text x="925.0" y="206" font-size="18"><tspan fill="#FEBC2E">5</tspan><tspan fill="#E8EDF7">1</tspan><tspan fill="#E8EDF7">2</tspan></text>
+<rect x="870" y="220" width="110" height="28" rx="5" fill="#10263A" stroke="#4FC3F7" stroke-width="1.8"/>
+<text x="925.0" y="240" font-size="18"><tspan fill="#FEBC2E">5</tspan><tspan fill="#E8EDF7">2</tspan><tspan fill="#E8EDF7">3</tspan></text>
+<rect x="870" y="254" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="925.0" y="274" font-size="18"><tspan fill="#FEBC2E">7</tspan><tspan fill="#E8EDF7">3</tspan><tspan fill="#E8EDF7">6</tspan></text>
+<rect x="870" y="288" width="110" height="28" rx="5" fill="#10263A" stroke="#31405F" stroke-width="1.1"/>
+<text x="925.0" y="308" font-size="18"><tspan fill="#FEBC2E">7</tspan><tspan fill="#E8EDF7">4</tspan><tspan fill="#E8EDF7">2</tspan></text>
+<line x1="714" y1="302" x2="866" y2="64" stroke="#3E4C68" stroke-width="1"/>
+<line x1="714" y1="166" x2="866" y2="98" stroke="#3E4C68" stroke-width="1"/>
+<line x1="714" y1="234" x2="866" y2="132" stroke="#3E4C68" stroke-width="1"/>
+<line x1="714" y1="98" x2="866" y2="166" stroke="#3E4C68" stroke-width="1"/>
+<line x1="714" y1="64" x2="866" y2="200" stroke="#4FC3F7" stroke-width="2"/>
+<line x1="714" y1="132" x2="866" y2="234" stroke="#4FC3F7" stroke-width="2"/>
+<line x1="714" y1="200" x2="866" y2="268" stroke="#3E4C68" stroke-width="1"/>
+<line x1="714" y1="268" x2="866" y2="302" stroke="#3E4C68" stroke-width="1"/>
+<text x="16" y="336" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="start">жёлтая — цифра текущего прохода; светлые — уже упорядоченные младшие разряды.</text>
+<text x="16" y="356" fill="#4FC3F7" font-size="13" font-family="PT Sans" text-anchor="start">512 и 523 равны по сотням: последний проход их не различает — порядок «512 раньше 523» дожил со второго прохода только благодаря стабильности.</text>
+</g>
+</svg>

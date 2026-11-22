@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1112" height="364" viewBox="-26 -26 1112 364" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="1112" height="364" rx="16" fill="#0E1524"/>
+<defs><marker id="m22vg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3DDC84"/></marker><marker id="m22vy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FEBC2E"/></marker><marker id="m22vr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B6B"/></marker></defs>
+<g>
+<text x="10" y="62" fill="#3DDC84" font-size="15" text-anchor="start" font-weight="bold">move noexcept</text>
+<text x="178" y="30" fill="#8FA0C0" font-size="12" text-anchor="start">старый, cap 4</text>
+<rect x="178" y="40" width="40" height="34" rx="6" fill="#10263A" stroke="#8FA0C0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="198" y="63" fill="#5C6B8A" font-size="15" text-anchor="middle" class="mono" font-weight="bold"></text>
+<rect x="222" y="40" width="40" height="34" rx="6" fill="#10263A" stroke="#8FA0C0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="242" y="63" fill="#5C6B8A" font-size="15" text-anchor="middle" class="mono" font-weight="bold"></text>
+<rect x="266" y="40" width="40" height="34" rx="6" fill="#10263A" stroke="#8FA0C0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="286" y="63" fill="#5C6B8A" font-size="15" text-anchor="middle" class="mono" font-weight="bold"></text>
+<rect x="310" y="40" width="40" height="34" rx="6" fill="#10263A" stroke="#8FA0C0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="330" y="63" fill="#5C6B8A" font-size="15" text-anchor="middle" class="mono" font-weight="bold"></text>
+<text x="410" y="30" fill="#8FA0C0" font-size="12" text-anchor="start">новый, cap 8</text>
+<rect x="410" y="40" width="40" height="34" rx="6" fill="#14301F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="430" y="63" fill="#3DDC84" font-size="15" text-anchor="middle" class="mono" font-weight="bold">a</text>
+<rect x="454" y="40" width="40" height="34" rx="6" fill="#14301F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="474" y="63" fill="#3DDC84" font-size="15" text-anchor="middle" class="mono" font-weight="bold">b</text>
+<rect x="498" y="40" width="40" height="34" rx="6" fill="#14301F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="518" y="63" fill="#3DDC84" font-size="15" text-anchor="middle" class="mono" font-weight="bold">c</text>
+<rect x="542" y="40" width="40" height="34" rx="6" fill="#14301F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="562" y="63" fill="#3DDC84" font-size="15" text-anchor="middle" class="mono" font-weight="bold">d</text>
+<rect x="586" y="40" width="40" height="34" rx="6" fill="#1E3A54" stroke="#4FC3F7" stroke-width="1.5"/>
+<text x="606" y="63" fill="#4FC3F7" font-size="15" text-anchor="middle" class="mono" font-weight="bold">e</text>
+<rect x="630" y="40" width="40" height="34" rx="6" fill="#10263A" stroke="#31405F" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="674" y="40" width="40" height="34" rx="6" fill="#10263A" stroke="#31405F" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="718" y="40" width="40" height="34" rx="6" fill="#10263A" stroke="#31405F" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M198,76 C198,96 430,96 430,78" fill="none" stroke="#3DDC84" stroke-width="1.3" marker-end="url(#m22vg)"/>
+<path d="M242,76 C242,96 474,96 474,78" fill="none" stroke="#3DDC84" stroke-width="1.3" marker-end="url(#m22vg)"/>
+<path d="M286,76 C286,96 518,96 518,78" fill="none" stroke="#3DDC84" stroke-width="1.3" marker-end="url(#m22vg)"/>
+<path d="M330,76 C330,96 562,96 562,78" fill="none" stroke="#3DDC84" stroke-width="1.3" marker-end="url(#m22vg)"/>
+<text x="10" y="84" fill="#3DDC84" font-size="13" text-anchor="start" class="mono">move ×4</text>
+<text x="782" y="52" fill="#3DDC84" font-size="13.5" text-anchor="start">старые — пустые оболочки</text>
+<text x="782" y="71" fill="#3DDC84" font-size="13.5" text-anchor="start">move не бросит: откат не нужен</text>
+<text x="10" y="166" fill="#FF6B6B" font-size="15" text-anchor="start" font-weight="bold">move может бросить</text>
+<text x="178" y="134" fill="#8FA0C0" font-size="12" text-anchor="start">старый, cap 4</text>
+<rect x="178" y="144" width="40" height="34" rx="6" fill="#10263A" stroke="#8FA0C0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="198" y="167" fill="#5C6B8A" font-size="15" text-anchor="middle" class="mono" font-weight="bold"></text>
+<rect x="222" y="144" width="40" height="34" rx="6" fill="#10263A" stroke="#8FA0C0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="242" y="167" fill="#5C6B8A" font-size="15" text-anchor="middle" class="mono" font-weight="bold"></text>
+<rect x="266" y="144" width="40" height="34" rx="6" fill="#2A2312" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="286" y="167" fill="#FEBC2E" font-size="15" text-anchor="middle" class="mono" font-weight="bold">c</text>
+<rect x="310" y="144" width="40" height="34" rx="6" fill="#2A2312" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="330" y="167" fill="#FEBC2E" font-size="15" text-anchor="middle" class="mono" font-weight="bold">d</text>
+<text x="410" y="134" fill="#8FA0C0" font-size="12" text-anchor="start">новый, cap 8</text>
+<rect x="410" y="144" width="40" height="34" rx="6" fill="#14301F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="430" y="167" fill="#3DDC84" font-size="15" text-anchor="middle" class="mono" font-weight="bold">a</text>
+<rect x="454" y="144" width="40" height="34" rx="6" fill="#14301F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="474" y="167" fill="#3DDC84" font-size="15" text-anchor="middle" class="mono" font-weight="bold">b</text>
+<rect x="498" y="144" width="40" height="34" rx="6" fill="#3A1F24" stroke="#FF6B6B" stroke-width="1.5"/>
+<text x="518" y="167" fill="#FF6B6B" font-size="15" text-anchor="middle" class="mono" font-weight="bold">✗</text>
+<rect x="542" y="144" width="40" height="34" rx="6" fill="#10263A" stroke="#31405F" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="586" y="144" width="40" height="34" rx="6" fill="#10263A" stroke="#31405F" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="630" y="144" width="40" height="34" rx="6" fill="#10263A" stroke="#31405F" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="674" y="144" width="40" height="34" rx="6" fill="#10263A" stroke="#31405F" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="718" y="144" width="40" height="34" rx="6" fill="#10263A" stroke="#31405F" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M198,180 C198,200 430,200 430,182" fill="none" stroke="#FF6B6B" stroke-width="1.3" marker-end="url(#m22vr)"/>
+<path d="M242,180 C242,200 474,200 474,182" fill="none" stroke="#FF6B6B" stroke-width="1.3" marker-end="url(#m22vr)"/>
+<path d="M286,180 C286,200 518,200 518,182" fill="none" stroke="#FF6B6B" stroke-width="1.3" marker-end="url(#m22vr)"/>
+<text x="10" y="188" fill="#FF6B6B" font-size="13" text-anchor="start" class="mono">move ×3</text>
+<text x="782" y="156" fill="#FF6B6B" font-size="13.5" text-anchor="start">исключение на 3-м: a, b уже уехали,</text>
+<text x="782" y="175" fill="#FF6B6B" font-size="13.5" text-anchor="start">вернуть нельзя — оба буфера испорчены</text>
+<text x="10" y="270" fill="#FEBC2E" font-size="15" text-anchor="start" font-weight="bold">поэтому: копия</text>
+<text x="178" y="238" fill="#8FA0C0" font-size="12" text-anchor="start">старый, cap 4</text>
+<rect x="178" y="248" width="40" height="34" rx="6" fill="#2A2312" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="198" y="271" fill="#FEBC2E" font-size="15" text-anchor="middle" class="mono" font-weight="bold">a</text>
+<rect x="222" y="248" width="40" height="34" rx="6" fill="#2A2312" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="242" y="271" fill="#FEBC2E" font-size="15" text-anchor="middle" class="mono" font-weight="bold">b</text>
+<rect x="266" y="248" width="40" height="34" rx="6" fill="#2A2312" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="286" y="271" fill="#FEBC2E" font-size="15" text-anchor="middle" class="mono" font-weight="bold">c</text>
+<rect x="310" y="248" width="40" height="34" rx="6" fill="#2A2312" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="330" y="271" fill="#FEBC2E" font-size="15" text-anchor="middle" class="mono" font-weight="bold">d</text>
+<text x="410" y="238" fill="#8FA0C0" font-size="12" text-anchor="start">новый, cap 8</text>
+<rect x="410" y="248" width="40" height="34" rx="6" fill="#2A2312" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="430" y="271" fill="#FEBC2E" font-size="15" text-anchor="middle" class="mono" font-weight="bold">a</text>
+<rect x="454" y="248" width="40" height="34" rx="6" fill="#2A2312" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="474" y="271" fill="#FEBC2E" font-size="15" text-anchor="middle" class="mono" font-weight="bold">b</text>
+<rect x="498" y="248" width="40" height="34" rx="6" fill="#2A2312" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="518" y="271" fill="#FEBC2E" font-size="15" text-anchor="middle" class="mono" font-weight="bold">c</text>
+<rect x="542" y="248" width="40" height="34" rx="6" fill="#2A2312" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="562" y="271" fill="#FEBC2E" font-size="15" text-anchor="middle" class="mono" font-weight="bold">d</text>
+<rect x="586" y="248" width="40" height="34" rx="6" fill="#1E3A54" stroke="#4FC3F7" stroke-width="1.5"/>
+<text x="606" y="271" fill="#4FC3F7" font-size="15" text-anchor="middle" class="mono" font-weight="bold">e</text>
+<rect x="630" y="248" width="40" height="34" rx="6" fill="#10263A" stroke="#31405F" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="674" y="248" width="40" height="34" rx="6" fill="#10263A" stroke="#31405F" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="718" y="248" width="40" height="34" rx="6" fill="#10263A" stroke="#31405F" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M198,284 C198,304 430,304 430,286" fill="none" stroke="#FEBC2E" stroke-width="1.3" marker-end="url(#m22vy)"/>
+<path d="M242,284 C242,304 474,304 474,286" fill="none" stroke="#FEBC2E" stroke-width="1.3" marker-end="url(#m22vy)"/>
+<path d="M286,284 C286,304 518,304 518,286" fill="none" stroke="#FEBC2E" stroke-width="1.3" marker-end="url(#m22vy)"/>
+<path d="M330,284 C330,304 562,304 562,286" fill="none" stroke="#FEBC2E" stroke-width="1.3" marker-end="url(#m22vy)"/>
+<text x="10" y="292" fill="#FEBC2E" font-size="13" text-anchor="start" class="mono">copy ×4</text>
+<text x="782" y="260" fill="#FEBC2E" font-size="13.5" text-anchor="start">старый буфер цел до конца:</text>
+<text x="782" y="279" fill="#FEBC2E" font-size="13.5" text-anchor="start">бросит — просто выбросим новый</text>
+</g>
+</svg>

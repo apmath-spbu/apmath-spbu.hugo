@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="492" viewBox="-26 -26 1152 492" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="1152" height="492" rx="16" fill="#0E1524"/>
+<defs></defs>
+<g>
+<text x="16" y="22" fill="#8FA0C0" font-size="14" text-anchor="start" font-weight="bold">выражение</text>
+<text x="472" y="22" fill="#8FA0C0" font-size="14" text-anchor="start" font-weight="bold">что вызовется</text>
+<text x="782" y="22" fill="#8FA0C0" font-size="14" text-anchor="start" font-weight="bold">почему</text>
+<line x1="6" y1="32" x2="1094" y2="32" stroke="#31405F" stroke-width="1.5"/>
+<rect x="6" y="40" width="1088" height="34" rx="4" fill="#132C44"/>
+<text x="16" y="63" fill="#E8EDF7" font-size="15" text-anchor="start" class="mono">T b = a;</text>
+<rect x="460" y="47" width="5" height="20" rx="2" fill="#FEBC2E"/>
+<text x="474" y="63" fill="#FEBC2E" font-size="15.5" text-anchor="start" font-weight="bold">копирующий конструктор</text>
+<text x="782" y="63" fill="#8FA0C0" font-size="14.5" text-anchor="start">a — lvalue, жилец</text>
+<text x="16" y="99" fill="#E8EDF7" font-size="15" text-anchor="start" class="mono">T b = std::move(a);</text>
+<rect x="460" y="83" width="5" height="20" rx="2" fill="#3DDC84"/>
+<text x="474" y="99" fill="#3DDC84" font-size="15.5" text-anchor="start" font-weight="bold">move-конструктор</text>
+<text x="782" y="99" fill="#8FA0C0" font-size="14.5" text-anchor="start">xvalue: согласие на кражу</text>
+<rect x="6" y="112" width="1088" height="34" rx="4" fill="#132C44"/>
+<text x="16" y="135" fill="#E8EDF7" font-size="15" text-anchor="start" class="mono">T b = make();</text>
+<rect x="460" y="119" width="5" height="20" rx="2" fill="#4FC3F7"/>
+<text x="474" y="135" fill="#4FC3F7" font-size="15.5" text-anchor="start" font-weight="bold">ничего (C++17)</text>
+<text x="782" y="135" fill="#8FA0C0" font-size="14.5" text-anchor="start">prvalue строится сразу в b</text>
+<text x="16" y="171" fill="#E8EDF7" font-size="15" text-anchor="start" class="mono">b = make();</text>
+<rect x="460" y="155" width="5" height="20" rx="2" fill="#3DDC84"/>
+<text x="474" y="171" fill="#3DDC84" font-size="15.5" text-anchor="start" font-weight="bold">move-присваивание</text>
+<text x="782" y="171" fill="#8FA0C0" font-size="14.5" text-anchor="start">b уже жив, справа — временный</text>
+<rect x="6" y="184" width="1088" height="34" rx="4" fill="#132C44"/>
+<text x="16" y="207" fill="#E8EDF7" font-size="15" text-anchor="start" class="mono">T b = std::move(c);  // const T c</text>
+<rect x="460" y="191" width="5" height="20" rx="2" fill="#FF6B6B"/>
+<text x="474" y="207" fill="#FF6B6B" font-size="15.5" text-anchor="start" font-weight="bold">копирующий конструктор!</text>
+<text x="782" y="207" fill="#8FA0C0" font-size="14.5" text-anchor="start">const T&amp;&amp; не цепляется к T&amp;&amp;</text>
+<text x="16" y="243" fill="#E8EDF7" font-size="15" text-anchor="start" class="mono">f(std::move(a));  // f(const T&amp;)</text>
+<rect x="460" y="227" width="5" height="20" rx="2" fill="#FF6B6B"/>
+<text x="474" y="243" fill="#FF6B6B" font-size="15.5" text-anchor="start" font-weight="bold">ничего не переехало</text>
+<text x="782" y="243" fill="#8FA0C0" font-size="14.5" text-anchor="start">нет &amp;&amp; -перегрузки: просто ссылка</text>
+<rect x="6" y="256" width="1088" height="34" rx="4" fill="#132C44"/>
+<text x="16" y="279" fill="#E8EDF7" font-size="15" text-anchor="start" class="mono">v.push_back(a);</text>
+<rect x="460" y="263" width="5" height="20" rx="2" fill="#FEBC2E"/>
+<text x="474" y="279" fill="#FEBC2E" font-size="15.5" text-anchor="start" font-weight="bold">копия в буфер</text>
+<text x="782" y="279" fill="#8FA0C0" font-size="14.5" text-anchor="start">a — lvalue</text>
+<text x="16" y="315" fill="#E8EDF7" font-size="15" text-anchor="start" class="mono">v.push_back(std::move(a));</text>
+<rect x="460" y="299" width="5" height="20" rx="2" fill="#3DDC84"/>
+<text x="474" y="315" fill="#3DDC84" font-size="15.5" text-anchor="start" font-weight="bold">move в буфер</text>
+<text x="782" y="315" fill="#8FA0C0" font-size="14.5" text-anchor="start">a отдаёт ресурсы</text>
+<rect x="6" y="328" width="1088" height="34" rx="4" fill="#132C44"/>
+<text x="16" y="351" fill="#E8EDF7" font-size="15" text-anchor="start" class="mono">v.emplace_back("x", 42);</text>
+<rect x="460" y="335" width="5" height="20" rx="2" fill="#4FC3F7"/>
+<text x="474" y="351" fill="#4FC3F7" font-size="15.5" text-anchor="start" font-weight="bold">конструктор прямо в буфере</text>
+<text x="782" y="351" fill="#8FA0C0" font-size="14.5" text-anchor="start">ни копии, ни мува</text>
+<text x="16" y="387" fill="#E8EDF7" font-size="15" text-anchor="start" class="mono">return local;</text>
+<rect x="460" y="371" width="5" height="20" rx="2" fill="#4FC3F7"/>
+<text x="474" y="387" fill="#4FC3F7" font-size="15.5" text-anchor="start" font-weight="bold">NRVO, иначе move</text>
+<text x="782" y="387" fill="#8FA0C0" font-size="14.5" text-anchor="start">неявный move при return</text>
+<rect x="6" y="400" width="1088" height="34" rx="4" fill="#132C44"/>
+<text x="16" y="423" fill="#E8EDF7" font-size="15" text-anchor="start" class="mono">return std::move(local);</text>
+<rect x="460" y="407" width="5" height="20" rx="2" fill="#FF6B6B"/>
+<text x="474" y="423" fill="#FF6B6B" font-size="15.5" text-anchor="start" font-weight="bold">move — всегда</text>
+<text x="782" y="423" fill="#8FA0C0" font-size="14.5" text-anchor="start">NRVO выключен</text>
+</g>
+</svg>

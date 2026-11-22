@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="788" height="430" viewBox="-26 -26 788 430" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="788" height="430" rx="16" fill="#0E1524"/>
+<defs><marker id="fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4FC3F7"/></marker><marker id="fa1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3DDC84"/></marker><marker id="fa2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3DDC84"/></marker><marker id="fa3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FEBC2E"/></marker><marker id="fd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8FA0C0"/></marker></defs>
+<g font-family="Menlo" text-anchor="middle">
+<rect x="16" y="14" width="330" height="48" rx="24" fill="#10263A" stroke="#4FC3F7" stroke-width="1.4"/>
+<text x="181.0" y="44" fill="#E8EDF7" font-size="15" font-family="PT Sans" text-anchor="middle">нужен весь порядок?</text>
+<line x1="350" y1="38.0" x2="464" y2="38.0" stroke="#4FC3F7" stroke-width="1.8" marker-end="url(#fa0)"/>
+<text x="408.0" y="31.0" fill="#4FC3F7" font-size="14" font-family="PT Sans" text-anchor="middle" font-weight="bold">нет</text>
+<rect x="470" y="14" width="250" height="48" rx="8" fill="#14301F" stroke="#4FC3F7" stroke-width="1.5"/>
+<text x="595.0" y="35" fill="#4FC3F7" font-size="15">nth_element</text>
+<text x="595.0" y="53" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="middle">O(n) в среднем</text>
+<line x1="181.0" y1="64" x2="181.0" y2="88" stroke="#8FA0C0" stroke-width="1.6" marker-end="url(#fd)"/>
+<text x="191.0" y="82" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="start">да</text>
+<rect x="16" y="92" width="330" height="48" rx="24" fill="#10263A" stroke="#4FC3F7" stroke-width="1.4"/>
+<text x="181.0" y="122" fill="#E8EDF7" font-size="15" font-family="PT Sans" text-anchor="middle">ключи — целые, диапазон K ≲ n?</text>
+<line x1="350" y1="116.0" x2="464" y2="116.0" stroke="#3DDC84" stroke-width="1.8" marker-end="url(#fa1)"/>
+<text x="408.0" y="109.0" fill="#3DDC84" font-size="14" font-family="PT Sans" text-anchor="middle" font-weight="bold">да</text>
+<rect x="470" y="92" width="250" height="48" rx="8" fill="#14301F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="595.0" y="113" fill="#3DDC84" font-size="15">counting sort</text>
+<text x="595.0" y="131" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="middle">O(n + K)</text>
+<line x1="181.0" y1="142" x2="181.0" y2="166" stroke="#8FA0C0" stroke-width="1.6" marker-end="url(#fd)"/>
+<text x="191.0" y="160" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="start">нет</text>
+<rect x="16" y="170" width="330" height="48" rx="24" fill="#10263A" stroke="#4FC3F7" stroke-width="1.4"/>
+<text x="181.0" y="200" fill="#E8EDF7" font-size="15" font-family="PT Sans" text-anchor="middle">целые фиксированной ширины, n велико?</text>
+<line x1="350" y1="194.0" x2="464" y2="194.0" stroke="#3DDC84" stroke-width="1.8" marker-end="url(#fa2)"/>
+<text x="408.0" y="187.0" fill="#3DDC84" font-size="14" font-family="PT Sans" text-anchor="middle" font-weight="bold">да</text>
+<rect x="470" y="170" width="250" height="48" rx="8" fill="#14301F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="595.0" y="191" fill="#3DDC84" font-size="15">radix sort (LSD)</text>
+<text x="595.0" y="209" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="middle">O(n · w/8)</text>
+<line x1="181.0" y1="220" x2="181.0" y2="244" stroke="#8FA0C0" stroke-width="1.6" marker-end="url(#fd)"/>
+<text x="191.0" y="238" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="start">нет</text>
+<rect x="16" y="248" width="330" height="48" rx="24" fill="#10263A" stroke="#4FC3F7" stroke-width="1.4"/>
+<text x="181.0" y="278" fill="#E8EDF7" font-size="15" font-family="PT Sans" text-anchor="middle">важен порядок равных?</text>
+<line x1="350" y1="272.0" x2="464" y2="272.0" stroke="#FEBC2E" stroke-width="1.8" marker-end="url(#fa3)"/>
+<text x="408.0" y="265.0" fill="#FEBC2E" font-size="14" font-family="PT Sans" text-anchor="middle" font-weight="bold">да</text>
+<rect x="470" y="248" width="250" height="48" rx="8" fill="#14301F" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="595.0" y="269" fill="#FEBC2E" font-size="15">std::stable_sort</text>
+<text x="595.0" y="287" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="middle">n log n, буфер O(n)</text>
+<line x1="181.0" y1="298" x2="181.0" y2="322" stroke="#8FA0C0" stroke-width="1.6" marker-end="url(#fd)"/>
+<text x="191.0" y="316" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="start">нет</text>
+<rect x="56" y="326" width="250" height="48" rx="8" fill="#14301F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="181.0" y="347" fill="#3DDC84" font-size="15">std::sort</text>
+<text x="181.0" y="365" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="middle">по умолчанию · n log n</text>
+</g>
+</svg>

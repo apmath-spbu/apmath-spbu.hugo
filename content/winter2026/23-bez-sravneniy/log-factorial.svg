@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1092" height="332" viewBox="-26 -26 1092 332" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="1092" height="332" rx="16" fill="#0E1524"/>
+
+<g font-family="Menlo" text-anchor="middle">
+<text x="16" y="24" fill="#E8EDF7" font-size="14" font-family="PT Sans" text-anchor="start">n</text>
+<text x="110" y="24" fill="#E8EDF7" font-size="14" font-family="PT Sans" text-anchor="start">доля от n log₂ n:   </text>
+<rect x="260" y="13" width="14" height="12" rx="2" fill="#4FC3F7"/>
+<text x="280" y="24" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="start">log₂(n!)</text>
+<rect x="350" y="11" width="4" height="16" fill="#FEBC2E"/>
+<text x="360" y="24" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="start">merge, худший</text>
+<text x="640" y="24" fill="#4FC3F7" font-size="14" font-family="PT Sans" text-anchor="middle">⌈log₂ n!⌉</text>
+<text x="780" y="24" fill="#8FA0C0" font-size="14" font-family="PT Sans" text-anchor="middle">n log₂ n</text>
+<text x="930" y="24" fill="#FEBC2E" font-size="14" font-family="PT Sans" text-anchor="middle">merge, худший</text>
+<text x="16" y="66" fill="#E8EDF7" font-size="15" text-anchor="start">3</text>
+<rect x="110" y="50" width="460" height="22" rx="3" fill="#1A2740" stroke="#31405F"/>
+<rect x="110" y="50" width="250.1" height="22" rx="3" fill="#4FC3F7" fill-opacity="0.85"/>
+<text x="354.07589554762353" y="66" fill="#0E1524" font-size="13" font-family="PT Sans" text-anchor="end" font-weight="bold">54%</text>
+<rect x="398.2" y="46" width="4" height="30" fill="#FEBC2E"/>
+<text x="640" y="66" fill="#4FC3F7" font-size="14" text-anchor="middle">3</text>
+<text x="780" y="66" fill="#8FA0C0" font-size="14" text-anchor="middle">5</text>
+<text x="930" y="66" fill="#FEBC2E" font-size="14" text-anchor="middle">3</text>
+<text x="16" y="108" fill="#E8EDF7" font-size="15" text-anchor="start">10</text>
+<rect x="110" y="92" width="460" height="22" rx="3" fill="#1A2740" stroke="#31405F"/>
+<rect x="110" y="92" width="301.7" height="22" rx="3" fill="#4FC3F7" fill-opacity="0.85"/>
+<text x="405.7490995123325" y="108" fill="#0E1524" font-size="13" font-family="PT Sans" text-anchor="end" font-weight="bold">66%</text>
+<rect x="454.2" y="88" width="4" height="30" fill="#FEBC2E"/>
+<text x="640" y="108" fill="#4FC3F7" font-size="14" text-anchor="middle">22</text>
+<text x="780" y="108" fill="#8FA0C0" font-size="14" text-anchor="middle">33</text>
+<text x="930" y="108" fill="#FEBC2E" font-size="14" text-anchor="middle">25</text>
+<text x="16" y="150" fill="#E8EDF7" font-size="15" text-anchor="start">100</text>
+<rect x="110" y="134" width="460" height="22" rx="3" fill="#1A2740" stroke="#31405F"/>
+<rect x="110" y="134" width="363.3" height="22" rx="3" fill="#4FC3F7" fill-opacity="0.85"/>
+<text x="467.3310084058463" y="150" fill="#0E1524" font-size="13" font-family="PT Sans" text-anchor="end" font-weight="bold">79%</text>
+<rect x="504.7" y="130" width="4" height="30" fill="#FEBC2E"/>
+<text x="640" y="150" fill="#4FC3F7" font-size="14" text-anchor="middle">525</text>
+<text x="780" y="150" fill="#8FA0C0" font-size="14" text-anchor="middle">664</text>
+<text x="930" y="150" fill="#FEBC2E" font-size="14" text-anchor="middle">573</text>
+<text x="16" y="192" fill="#E8EDF7" font-size="15" text-anchor="start">1000</text>
+<rect x="110" y="176" width="460" height="22" rx="3" fill="#1A2740" stroke="#31405F"/>
+<rect x="110" y="176" width="393.7" height="22" rx="3" fill="#4FC3F7" fill-opacity="0.85"/>
+<text x="497.699378780727" y="192" fill="#0E1524" font-size="13" font-family="PT Sans" text-anchor="end" font-weight="bold">86%</text>
+<rect x="522.4" y="172" width="4" height="30" fill="#FEBC2E"/>
+<text x="640" y="192" fill="#4FC3F7" font-size="14" text-anchor="middle">8 530</text>
+<text x="780" y="192" fill="#8FA0C0" font-size="14" text-anchor="middle">9 966</text>
+<text x="930" y="192" fill="#FEBC2E" font-size="14" text-anchor="middle">8 977</text>
+<text x="16" y="234" fill="#E8EDF7" font-size="15" text-anchor="start">10⁶</text>
+<rect x="110" y="218" width="460" height="22" rx="3" fill="#1A2740" stroke="#31405F"/>
+<rect x="110" y="218" width="426.7" height="22" rx="3" fill="#4FC3F7" fill-opacity="0.85"/>
+<text x="530.7043503176485" y="234" fill="#0E1524" font-size="13" font-family="PT Sans" text-anchor="end" font-weight="bold">93%</text>
+<rect x="545.4" y="214" width="4" height="30" fill="#FEBC2E"/>
+<text x="640" y="234" fill="#4FC3F7" font-size="14" text-anchor="middle">18 488 885</text>
+<text x="780" y="234" fill="#8FA0C0" font-size="14" text-anchor="middle">19 931 569</text>
+<text x="930" y="234" fill="#FEBC2E" font-size="14" text-anchor="middle">18 951 425</text>
+<text x="16" y="272" fill="#8FA0C0" font-size="13" font-family="PT Sans" text-anchor="start">n log₂ n завышает предел: при n = 10⁶ на 7% — это и есть член −1.44n. Merge в худшем случае — в 2.5% от предела, на случайном входе — в 1%.</text>
+</g>
+</svg>
