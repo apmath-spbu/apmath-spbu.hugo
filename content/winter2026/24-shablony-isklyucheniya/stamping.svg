@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="370" viewBox="-26 -26 1152 370" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="1152" height="370" rx="16" fill="#0E1524"/>
+<defs><marker id="m24b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4FC3F7"/></marker><marker id="m24g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3DDC84"/></marker><marker id="m24s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8FA0C0"/></marker></defs>
+<g>
+<text x="14" y="22" fill="#8FA0C0" font-size="15" font-weight="bold">исходник: рецепт</text>
+<rect x="14" y="36" width="290" height="150" rx="8" fill="#10263A" stroke="#31405F" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="30" y="70" fill="#E8EDF7" font-size="14" class="mono">template &lt;typename T&gt;</text>
+<text x="30" y="94" fill="#E8EDF7" font-size="14" class="mono">T myMax(T a, T b)</text>
+<text x="30" y="118" fill="#E8EDF7" font-size="14" class="mono">{ return a &lt; b ? b : a; }</text>
+<text x="30" y="160" fill="#8FA0C0" font-size="13.5">сам по себе — 0 байт машинного кода</text>
+<text x="372" y="22" fill="#8FA0C0" font-size="15" font-weight="bold">инстанцирование: по функции на каждый T</text>
+<line x1="306" y1="92" x2="380" y2="66" stroke="#3DDC84" stroke-width="1.8" marker-end="url(#m24g)"/>
+<line x1="306" y1="122" x2="380" y2="150" stroke="#4FC3F7" stroke-width="1.8" marker-end="url(#m24b)"/>
+<rect x="386" y="36" width="340" height="62" rx="8" fill="#14301F" stroke="#3DDC84" stroke-width="1.6"/>
+<text x="400" y="62" fill="#3DDC84" font-size="14" class="mono">int myMax&lt;int&gt;(int, int)</text>
+<text x="400" y="86" fill="#8FA0C0" font-size="13">из вызова myMax(2, 7): T = int</text>
+<rect x="386" y="122" width="340" height="62" rx="8" fill="#12304A" stroke="#4FC3F7" stroke-width="1.6"/>
+<text x="400" y="148" fill="#4FC3F7" font-size="13.5" class="mono">double myMax&lt;double&gt;(double, double)</text>
+<text x="400" y="172" fill="#8FA0C0" font-size="13">из вызова myMax(1.5, 0.5): T = double</text>
+<line x1="760" y1="10" x2="760" y2="200" stroke="#31405F" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="782" y="22" fill="#8FA0C0" font-size="15" font-weight="bold">два .cpp, оба зовут myMax(int)</text>
+<rect x="782" y="36" width="140" height="62" rx="8" fill="#14301F" stroke="#3DDC84" stroke-width="1.4"/>
+<text x="852" y="61" fill="#E8EDF7" font-size="14" class="mono" text-anchor="middle">a.o</text>
+<text x="852" y="84" fill="#3DDC84" font-size="12" class="mono" text-anchor="middle">weak myMax&lt;int&gt;</text>
+<rect x="944" y="36" width="140" height="62" rx="8" fill="#14301F" stroke="#3DDC84" stroke-width="1.4"/>
+<text x="1014" y="61" fill="#E8EDF7" font-size="14" class="mono" text-anchor="middle">b.o</text>
+<text x="1014" y="84" fill="#3DDC84" font-size="12" class="mono" text-anchor="middle">weak myMax&lt;int&gt;</text>
+<line x1="852" y1="100" x2="910" y2="128" stroke="#8FA0C0" stroke-width="1.6" marker-end="url(#m24s)"/>
+<line x1="1014" y1="100" x2="956" y2="128" stroke="#8FA0C0" stroke-width="1.6" marker-end="url(#m24s)"/>
+<rect x="822" y="132" width="222" height="52" rx="8" fill="#10263A" stroke="#E8EDF7" stroke-width="1.4"/>
+<text x="933" y="154" fill="#E8EDF7" font-size="14" text-anchor="middle">программа: ld оставил</text>
+<text x="933" y="174" fill="#E8EDF7" font-size="14" text-anchor="middle">одну копию myMax&lt;int&gt;</text>
+<rect x="14" y="216" width="1070" height="92" rx="8" fill="#0E1524" stroke="#31405F" stroke-width="1.2"/>
+<text x="30" y="242" fill="#3DDC84" font-size="13.5" class="mono">$ clang++ -O0 -c tmpl24.cpp &amp;&amp; nm tmpl24.o | c++filt</text>
+<text x="30" y="264" fill="#E8EDF7" font-size="13.5" class="mono">  T double myMax&lt;double&gt;(double, double)   ·   T int myMax&lt;int&gt;(int, int)</text>
+<text x="30" y="292" fill="#FEBC2E" font-size="13.5" class="mono">$ clang++ -O2 …</text>
+<text x="166" y="292" fill="#8FA0C0" font-size="14">вызовы встроены (inline) — символов myMax в объектнике нет вовсе; рецепт всё равно нужен целиком</text>
+</g>
+</svg>

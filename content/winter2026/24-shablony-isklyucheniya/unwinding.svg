@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="404" viewBox="-26 -26 1152 404" style="max-width:100%;height:auto"><style>text{font-family:'PT Sans','Segoe UI',Verdana,sans-serif}.mono{font-family:Menlo,Consolas,'Courier New',monospace}</style><rect x="-26" y="-26" width="1152" height="404" rx="16" fill="#0E1524"/>
+<defs><marker id="m24r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B6B"/></marker></defs>
+<g>
+<text x="14" y="20" fill="#8FA0C0" font-size="15" font-weight="bold">стек вызовов (верхний кадр — самый свежий)</text>
+<rect x="14" y="34" width="500" height="78" rx="8" fill="#10263A" stroke="#31405F" stroke-width="1.5"/>
+<text x="28" y="60" fill="#E8EDF7" font-size="15" class="mono" font-weight="bold">inner()</text>
+<rect x="130" y="46" width="150" height="54" rx="7" fill="#2A2312" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="205" y="68" fill="#FEBC2E" font-size="14" class="mono" text-anchor="middle">Guard c</text>
+<text x="205" y="89" fill="#FEBC2E" font-size="12.5" text-anchor="middle">① умирает первым</text>
+<rect x="296" y="46" width="206" height="54" rx="7" fill="#2A1620" stroke="#FF6B6B" stroke-width="1.8"/>
+<text x="399" y="68" fill="#FF6B6B" font-size="13.5" class="mono" text-anchor="middle">throw runtime_error</text>
+<text x="399" y="89" fill="#FF6B6B" font-size="12.5" text-anchor="middle">отсюда начинается полёт</text>
+<rect x="14" y="124" width="500" height="78" rx="8" fill="#10263A" stroke="#31405F" stroke-width="1.5"/>
+<text x="28" y="150" fill="#E8EDF7" font-size="15" class="mono" font-weight="bold">outer()</text>
+<rect x="130" y="136" width="150" height="54" rx="7" fill="#2A2312" stroke="#FEBC2E" stroke-width="1.5"/>
+<text x="205" y="158" fill="#FEBC2E" font-size="14" class="mono" text-anchor="middle">Guard b</text>
+<text x="205" y="179" fill="#FEBC2E" font-size="12.5" text-anchor="middle">② умирает вторым</text>
+<rect x="296" y="136" width="206" height="54" rx="7" fill="#0E1524" stroke="#31405F" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="399" y="158" fill="#5C6B8A" font-size="14" class="mono" text-anchor="middle">Guard never</text>
+<text x="399" y="179" fill="#5C6B8A" font-size="12.5" text-anchor="middle">не создан — и не умирает</text>
+<rect x="14" y="214" width="500" height="78" rx="8" fill="#10263A" stroke="#31405F" stroke-width="1.5"/>
+<text x="28" y="240" fill="#E8EDF7" font-size="15" class="mono" font-weight="bold">main()</text>
+<rect x="130" y="226" width="150" height="54" rx="7" fill="#14301F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="205" y="248" fill="#3DDC84" font-size="14" class="mono" text-anchor="middle">Guard a</text>
+<text x="205" y="269" fill="#3DDC84" font-size="12.5" text-anchor="middle">вне try — живёт до }</text>
+<rect x="296" y="226" width="206" height="54" rx="7" fill="#12304A" stroke="#4FC3F7" stroke-width="1.6"/>
+<text x="399" y="248" fill="#4FC3F7" font-size="13.5" class="mono" text-anchor="middle">try { outer(); } catch</text>
+<text x="399" y="269" fill="#4FC3F7" font-size="12.5" text-anchor="middle">③ здесь полёт кончается</text>
+<path d="M504,73 H538 V253 H508" fill="none" stroke="#FF6B6B" stroke-width="2.2" marker-end="url(#m24r)"/>
+<text x="548" y="150" fill="#FF6B6B" font-size="13">кадры</text>
+<text x="548" y="167" fill="#FF6B6B" font-size="13">inner, outer</text>
+<text x="548" y="184" fill="#FF6B6B" font-size="13">убраны</text>
+<text x="660" y="20" fill="#8FA0C0" font-size="15" font-weight="bold">реальный вывод программы</text>
+<rect x="660" y="34" width="426" height="258" rx="8" fill="#0E1524" stroke="#31405F" stroke-width="1.2"/>
+<text x="680" y="64" fill="#3DDC84" font-size="15" class="mono">+ a</text>
+<text x="680" y="94" fill="#3DDC84" font-size="15" class="mono">+ b</text>
+<text x="680" y="124" fill="#3DDC84" font-size="15" class="mono">+ c</text>
+<text x="680" y="154" fill="#FEBC2E" font-size="15" class="mono">~ c</text>
+<text x="680" y="184" fill="#FEBC2E" font-size="15" class="mono">~ b</text>
+<text x="680" y="214" fill="#4FC3F7" font-size="15" class="mono">поймано: авария!</text>
+<text x="680" y="244" fill="#3DDC84" font-size="15" class="mono">~ a</text>
+<text x="860" y="124" fill="#8FA0C0" font-size="13">← throw в inner</text>
+<text x="860" y="154" fill="#8FA0C0" font-size="13">← ① раскрутка inner</text>
+<text x="860" y="184" fill="#8FA0C0" font-size="13">← ② раскрутка outer</text>
+<text x="860" y="214" fill="#8FA0C0" font-size="13">← ③ тело catch</text>
+<text x="860" y="244" fill="#8FA0C0" font-size="13">← обычный конец main</text>
+<text x="680" y="276" fill="#5C6B8A" font-size="12.5">clang++ -std=c++20 -O2, запуск</text>
+<text x="14" y="330" fill="#E8EDF7" font-size="15">Деструкторы пролетаемых кадров работают <tspan fill="#FEBC2E" font-weight="bold">до входа в catch</tspan>, в порядке, обратном созданию; несозданный объект не разрушается</text>
+</g>
+</svg>
